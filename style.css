@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --fundo-cinema: #0b0b0d;
+    --fundo-card:#1e1e24;
+    --branco: aliceblue;
+    --cinza:rgb(117, 117, 117);
+    --brilho: rgb(0, 0, 0);
+}
+
+body {
+    background-color: #0b0b0d;
+    color: aliceblue;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: rgb(99, 99, 99, 0.75);
+    text-align: center;
+    z-index: 1000;
+    font-family: "Host Grotesk", sans-serif;
+}
+
+.link {
+    text-decoration: none;
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    color: aliceblue;
+}
+
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    padding: 40px;
+    gap: 40px;
+    margin: 0 auto;
+    background-color: var(--fundo-cinema);
+}
+
+.ordem {
+    padding: 40px;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    font-family: "Host Grotesk", sans-serif;
+    background-color: var(--fundo-card);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 360px;
+    justify-content: space-between;
+    width: 200px;
+    transition: transform 0.5s ease;
+}
+
+.ordem:hover{
+    transform: translateY(-15px);
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px whitesmoke;
+}
+
+.ordem:hover .foto-temp{
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px whitesmoke;
+    transition: transform 0.5s ease;
+}
+
+.foto-temp {
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid var(--branco);
+}
+
+.titulo{
+    font-family:  "UnifrakturMaguntia", cursive;
+    text-align: center;
+    letter-spacing: 3px;
+    color:var(--branco);
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+button {
+   background-color: var(--cinza);
+   padding: 10px;
+   border-radius: 10px;
+   color: aliceblue;
+   border: none;
+}
+
+button:active{
+    transform: scale(0.90);
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Notable&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
